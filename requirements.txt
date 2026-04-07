@@ -1,0 +1,12 @@
+# Core - Agent framework with Ollama support
+smolagents>=1.0.0
+litellm>=1.40.0
+
+# LLM Client - OpenAI compatible API for Ollama
+openai>=1.30.0
+
+# Terminal UI
+rich>=13.7.0
+
+# Environment
+python-dotenv>=1.0.0
